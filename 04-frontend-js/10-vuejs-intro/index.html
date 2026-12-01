@@ -4,11 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        .mike {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .majeur {
+            color: red;
+        }
+        .vieux {
+            background-color: lightblue;
+        }
+    </style>
     <!-- <script src="./assets/vue.global.js"></script> -->
     <script src="./assets/script.js" type="module"></script>
 </head>
 <body id="monApp">
-    <h1>{{ message }}</h1>
-    <h2>{{ toto }}</h2>
+    <h1>{{ nom }}</h1>
+    <h2 class="mike" :class="{ majeur: estMajeur, vieux: plusDe30Ans }">{{ age }}</h2>
+    <h3>{{ ageCalcule }}</h3>
+    <button @click="vieillir">Vieillir d'un an</button>
+    <button @click="rajeunir" :data-toto="intervalle">Rajeunir</button>
+    <input type="number" v-model="intervalle"> {{ intervalle }} 
+    <div>
+        Vous êtes 
+        <span v-if="estMajeur">majeur</span>
+        <!-- <span v-else-if="">majeur</span> -->
+        <p v-else>mineur</p>
+    </div>
 </body>
 </html>
