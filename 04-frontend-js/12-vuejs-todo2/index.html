@@ -15,18 +15,20 @@
             <h2>Ajouter une tâche</h2>
             <div>
                 <label>Nom de la tâche</label>
-                <input type="text">
+                <input type="text" v-model="newName">
             </div>
             <div>
                 <label>Importance (1 à 5)</label>
-                <input type="number" step="1" min="1" max="5">
+                <select v-model="newPriority">
+                    <option v-for="onePriority in priorityList" :value="onePriority">{{ onePriority }}</option>
+                </select> {{ priorityName }}
             </div>
             <div>
                 <label>Date limite</label>
-                <input type="datetime-local">
+                <input type="date" v-model="newDeadline">
             </div>
             <div>
-                <button>Ajouter</button>
+                <button @click="addTask">Ajouter</button>
             </div>
         </section>
         <section class="task__list">
@@ -41,10 +43,10 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td>Exemple</td>
-                        <td>2</td>
-                        <td>02/12/2026</td>
+                    <tr v-for="oneTask in taskList">
+                        <td>{{ oneTask.name }}</td>
+                        <td>{{ oneTask.priority }}</td>
+                        <td>{{ oneTask.deadline }}</td>
                     </tr>
                 </tbody>
              </table>

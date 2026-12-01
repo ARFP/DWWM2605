@@ -28,6 +28,7 @@ const app = {
     }, 
 
     mounted() {
+        
         let fromLocalStorage = localStorage.getItem('tasks');
         this.registeredTasks = JSON.parse(fromLocalStorage);
     },
