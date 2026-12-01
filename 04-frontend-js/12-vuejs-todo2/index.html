@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="./assets/style.css">
+    <script src="./assets/main.js" type="module"></script>
+</head>
+<body id="app">
+    <h1>Liste de tâches</h1>
+    <main class="task">
+        <section class="task__new">
+            <!-- Ajout d'un tâche -->
+            <h2>Ajouter une tâche</h2>
+            <div>
+                <label>Nom de la tâche</label>
+                <input type="text">
+            </div>
+            <div>
+                <label>Importance (1 à 5)</label>
+                <input type="number" step="1" min="1" max="5">
+            </div>
+            <div>
+                <label>Date limite</label>
+                <input type="datetime-local">
+            </div>
+            <div>
+                <button>Ajouter</button>
+            </div>
+        </section>
+        <section class="task__list">
+            <!-- Liste des tâches -->
+             <h2>Liste des tâches</h2>
+             <table>
+                <thead>
+                    <tr>
+                        <th>Nom de la tâche</th>
+                        <th>Importance</th>
+                        <th>Date limite</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Exemple</td>
+                        <td>2</td>
+                        <td>02/12/2026</td>
+                    </tr>
+                </tbody>
+             </table>
+        </section>
+    </main>
+</body>
+</html>
