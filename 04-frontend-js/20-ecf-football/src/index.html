@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr-fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultats du tournoi de Football</title>
+    <link rel="stylesheet" href="./assets/style.css">
+    <script src="./assets/main.js" type="module"></script>
+</head>
+
+<body>
+
+    <div id="appFootball">
+
+        <header class="header">
+            <h1>Tournoi de Football - Developers Cup</h1>
+            <span><strong>ECF (Évaluation en Cours de Formation)</strong>: Développer des interfaces utilisateur</span>
+        </header>
+
+        <main>
+
+            <section class="summary">
+                <div class="summary__item">
+                    <span>🥅</span>
+                    <div class="summary__stats">
+                        <h2>Buts inscrits</h2>
+                        <span>116 buts</span>
+                        <span>3.87 par rencontre</span>
+                    </div>
+                </div>
+                <div class="summary__item">
+                    <span>🏅</span>
+                    <div class="summary__stats">
+                        <h2>Leader provisoire</h2>
+                        <span class="summary__stats__leader">Agen</span>
+                        <span>21 Pts • +4 Diff</span>
+                    </div>
+                </div>
+                <div class="summary__item">
+                    <span>⚔️</span>
+                    <div class="summary__stats">
+                        <h2>Meilleure attaque</h2>
+                        <span>Mulhouse</span>
+                        <span>23 Buts Pour (BP)</span>
+                    </div>
+                </div>
+                <div class="summary__item ">
+                    <span>🛡️</span>
+                    <div class="summary__stats">
+                        <h2>Meilleure défense</h2>
+                        <span>Valenciennes</span>
+                        <span>18 Buts Concédés (BC)</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="stats">
+                <section class="stats__matchs" id="stats__matchs">
+                    <h2>🏟️ Grille des Matchs</h2>
+
+                    <!-- <article class="stats__match">
+                        <h3>Annecy Toulon</h3>
+                        <section>
+                            <h4>Match aller</h4>
+                            <span>Annecy <data value="1">1</data></span>
+                            <span class="stats__match__winner">Toulon <data value="2">2</data></span>
+                        </section>
+                        <section>
+                            <h4>Match retour</h4>
+                            <span>Toulon <data value="1">1</data></span>
+                            <span class="stats__match__winner">Annecy <data value="4">4</data></span>
+                        </section>
+                    </article> -->
+
+                </section>
+                <section class="stats__ranking">
+                    <h2>📊 Classement Général</h2>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Pos</th>
+                                <th>Club / Équipe</th>
+                                <th title="Matchs Joués">J</th>
+                                <th title="Gagnés">G</th>
+                                <th title="Nuls">N</th>
+                                <th title="Perdus">P</th>
+                                <th title="Buts Pour">BP</th>
+                                <th title="Buts Contre">BC</th>
+                                <th title="Différence de buts">Diff</th>
+                                <th>Pts</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span>1</span></td>
+                                <td>Agen</td>
+                                <td>10</td>
+                                <td>7</td>
+                                <td>0</td>
+                                <td>3</td>
+                                <td>21</td>
+                                <td>17</td>
+                                <td class="positive">+4</td>
+                                <td class="leader">21</td>
+                            </tr>
+                            <tr>
+                                <td><span>2</span></td>
+                                <td>Mulhouse</td>
+                                <td>10</td>
+                                <td>5</td>
+                                <td>2</td>
+                                <td>3</td>
+                                <td>23</td>
+                                <td>19</td>
+                                <td>+4</td>
+                                <td>18</td>
+                            </tr>
+                            <tr>
+                                <td><span>3</span></td>
+                                <td>Valenciennes</td>
+                                <td>10</td>
+                                <td>4</td>
+                                <td>2</td>
+                                <td>4</td>
+                                <td>18</td>
+                                <td>18</td>
+                                <td>0</td>
+                                <td>14</td>
+                            </tr>
+                            <tr>
+                                <td><span>4</span></td>
+                                <td>Annecy</td>
+                                <td>10</td>
+                                <td>4</td>
+                                <td>1</td>
+                                <td>5</td>
+                                <td>19</td>
+                                <td>21</td>
+                                <td class="negative">-2</td>
+                                <td>13</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="5">
+                                    <span class="circle win"></span> Victoire = 3pts
+                                    <span class="circle nul"></span> Nul = 1pt
+                                    <span class="circle loss"></span> Défaite  = 0pt
+                                </td>
+                                <td colspan="5">
+                                    Critères : Points &gt; Différence &gt; Buts Pour (BP)
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+
+                </section>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
