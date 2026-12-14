@@ -1,15 +1,22 @@
 /* Football APP Starter Kit */ 
 
-/*
+
+fetch('')
+.then(response => { return response.json() })
+.then(data => { console.log(data) })
+
+
+
 async function obtenirJson() {
     return await fetch('')
         .then(data => {
             return data.json();
         })
+        .then( json => {})
         .catch(error => {
             console.error(error);
         });
-}*/
+}
 
 /**
  * Récupère les données JSON
@@ -17,6 +24,7 @@ async function obtenirJson() {
  * @returns {Object[]} Le JSON converti en tableau JS  
  */
 async function obtenirJson2(cheminVersLeJson) {
+
     try {
         let reponse = await fetch(cheminVersLeJson);
         if(!reponse.ok) {
@@ -31,6 +39,7 @@ async function obtenirJson2(cheminVersLeJson) {
     }
 }
 
+/** @var {Array} resultat contient les données brutes du tournoi */
 let resultat = await obtenirJson2('./tournoi/football.json');
 console.log(resultat);
 
@@ -65,6 +74,9 @@ resultat.forEach((uneRencontre) => {
     });
 });*/
 
+/**
+ * Pour chaque élément du tableau "resultat", crée un objet contenant les données formatées
+ */
 let monTableau = resultat.map((uneRencontre) => {
 
     let [score1Equipe1, score1Equipe2] = uneRencontre.score[0].split('-');
